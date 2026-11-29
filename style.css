@@ -3,7 +3,7 @@
 -------------------- */
 
 :root {
-  --theme-color: #00a0a0;
+  --theme-color: #639ccf;
 }
 
 * {
@@ -27,7 +27,7 @@ body {
 
 h1, h2, h3 {
   color: var(--theme-color);
-  border-bottom: dashed 0.1em var(--theme-color);
+  border-bottom: dotted 0.075em var(--theme-color);
 }
 
 /* --------------------
@@ -47,7 +47,7 @@ ul {
   list-style: none;
 }
 li:before {
-  content: "★";
+  content: "・";
   color: var(--theme-color);
 }
 
@@ -57,7 +57,7 @@ li:before {
 
 table {
   border-spacing: 0;
-  border-collapse: collapse;
+  border-collapse:separate;
   border: solid 1px #f0f0f0;
   min-width: 70%;
 }
